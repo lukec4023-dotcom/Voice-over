@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sleep ASMR \u0026 Voice Over Studio",
+  "description": "Professional AI voice-over studio and calming Sleep ASMR generator featuring Gemini 3.8 Flash TTS with 40 vocal burst emotions and seamless calming audio loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
